@@ -99,7 +99,7 @@ db-tables:
 
         * injectable - whether or not this should be vulnerable to SQL injection.
 
-        * qstring - the query to be made. Can include session and form data using $session.<sess_data> and $form.<formdata>, just make sure to leave spaces around each use of $session and $form variables.
+        * qstring - the query to be made. Can include session and form data using $session.<sess_data> and $form.\<formdata>, just make sure to leave spaces around each use of $session and $form variables.
 
     * response - required if action is 'response'. Defines a response to send to whoever accessed this route.
 
