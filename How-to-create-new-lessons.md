@@ -80,7 +80,7 @@ db-tables:
 
     * path - the url for this custom route
 
-    * action - what should happen when this route is accessed. There are 4 different types of actions that are currently implemented: 'send-webrequest', 'sql-query', 'response', and run a custom script. To run a custom script, instead of placing a string in this field, write $custom.<name_of_script>( <params> ). The spaces between the parentheses and the params are required. You can also include form-fields and session variables 
+    * action - what should happen when this route is accessed. There are 4 different types of actions that are currently implemented: 'send-webrequest', 'sql-query', 'response', and run a custom script. To run a custom script, instead of placing a string in this field, write $custom.<name_of_script>( \<params> ). The spaces between the parentheses and the params are required. You can also include form-fields and session variables 
  as parameters using $form.<form_field> and $session.<session_variable> respectively.
 
     * success_if_true - if this is true, the action is a custom script, and that script returns true, consider the lesson completed.
