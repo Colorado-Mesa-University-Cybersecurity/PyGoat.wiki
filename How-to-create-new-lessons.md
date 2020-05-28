@@ -24,6 +24,8 @@ Required fields:
 
 * difficulty - an positive integer that corresponds to how difficult you think this lesson is.
 
+* numberOfPages - a positive integer that lists the number of pages in the lesson
+
 * completable - "true" or "false" (without the quotes) depending on whether or not the lesson has a challenge in it. If it does, then put true. Otherwise, false.
 
 Optional fields:
