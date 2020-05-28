@@ -20,7 +20,9 @@ Required fields:
 
 * content - the name of the html file for this lesson. Should match a filename in the templates/content folder.
 
-* difficulty - an positive integer that corresponds to how difficult you think this lesson is. This will determine where the lesson ends up in the sorting order on the sidebar
+* group - the group or category the lesson belongs to. This is used to group the lessons within the sidebar of the UI.
+
+* difficulty - an positive integer that corresponds to how difficult you think this lesson is.
 
 * completable - "true" or "false" (without the quotes) depending on whether or not the lesson has a challenge in it. If it does, then put true. Otherwise, false.
 
