@@ -144,3 +144,16 @@ routes:
                     </text>
                 </comment>'
 ```
+
+
+***
+
+## HTML lesson template format
+
+The HTML that the Flask server sends to the client is created using the jinja template engine.
+
+All lesson templates must be split into pages with each page contained within a div with a class of 'page#' where number is the page number. the number of pages should match the number of pages property of the yaml file.
+
+All styles are to be done inline or using unique classes and Ids. main.css in static/css contains all of the styles that are applied to the document, take care not to alter any that are there.
+
+Do not include html, body, main, header, or footer elements in the lesson
