@@ -18,7 +18,7 @@ Required fields:
 
 * url - the url of the lesson. Make it similar to the name of the lesson, but without spaces or special characters. Needs to be unique
 
-* content - the name of the html file for this lesson. Should match a filename in the templates/content folder.
+* content - the name of the html file for this lesson. Should match a filename in the templates/content folder. use the same name as the custom lesson + .html
 
 * group - the group or category the lesson belongs to. This is used to group the lessons within the sidebar of the UI.
 
