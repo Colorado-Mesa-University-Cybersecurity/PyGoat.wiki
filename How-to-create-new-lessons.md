@@ -10,7 +10,7 @@ To create a lesson for PyGoat, you will need to write three things.
 
 ***
 
-Important Note: Any changes to the lessons will not take effect unless the user deletes app/pygoat.db after making new lessons or expanding lessons.
+Important Note: Any changes to the lessons will not take effect unless the user deletes app/pygoat.db after making new lessons or expanding lessons. Users must also restart the python server for the changes to take effect
 
 ## Yaml lesson format
 
